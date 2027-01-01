@@ -43,6 +43,14 @@
 | ![Окно профиля](screenshots/01_profile.png) | ![Рабочий стол](screenshots/02_desktop.png) |
 | ![Меню Пуск](screenshots/03_menu.png) | |
 
+## Обложка для Steam-гайда
+
+Квадратные обложки 1024×1024 (1:1) — в папке [`cover/`](cover/):
+
+- `cover/cover_3.png` — рекомендуемая (абстрактный фон, лучше всего читается)
+- `cover/cover_2.png` — рабочий стол с CRT-монитором
+- `cover/cover_1.png` — ретро-десктоп с окном чата
+
 ## Известные мелочи
 
 - «Quick Load» / «Press to run BIOS setup» на экране загрузки BIOS — текст зашит в сцене (`level0`), не локализуется.
